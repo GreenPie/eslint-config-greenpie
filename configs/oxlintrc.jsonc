@@ -719,6 +719,7 @@
     // JSDoc
 
     "jsdoc/no-blank-blocks": "error",
+    "jsdoc/require-template-description": "error",
     "jsdoc/require-throws-description": "error",
 
     // Node
