@@ -29,6 +29,7 @@ This is a repository for ESLint/oxlint shared configurations.
 - The agent must add a changeset for every release-worthy change.
 - Run `vp run changeset` to create a changeset.
 - Changeset text must be in English and describe only the changes that actually happened.
+- For lint rule changes, use short bullets that say which rules were enabled, disabled or changed and why. Link each rule name to its official documentation. Group rules that share a reason.
 - Use a `minor` changeset for new or changed lint rules and published toolchain updates.
 - Use a `patch` changeset for fixes to existing behavior.
 - Use a `major` changeset only for an intentional breaking change.
