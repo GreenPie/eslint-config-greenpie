@@ -2,35 +2,19 @@ minimumReleaseAgeExcludePrune: true
 
 minimumReleaseAgeExclude:
   - eslint-plugin-vue@10.13.0
-  - '@oxlint/binding-android-arm-eabi@1.96.0'
-  - '@oxlint/binding-android-arm64@1.96.0'
-  - '@oxlint/binding-darwin-arm64@1.96.0'
-  - '@oxlint/binding-darwin-x64@1.96.0'
-  - '@oxlint/binding-freebsd-x64@1.96.0'
-  - '@oxlint/binding-linux-arm-gnueabihf@1.96.0'
-  - '@oxlint/binding-linux-arm-musleabihf@1.96.0'
-  - '@oxlint/binding-linux-arm64-gnu@1.96.0'
-  - '@oxlint/binding-linux-arm64-musl@1.96.0'
-  - '@oxlint/binding-linux-ppc64-gnu@1.96.0'
-  - '@oxlint/binding-linux-riscv64-gnu@1.96.0'
-  - '@oxlint/binding-linux-riscv64-musl@1.96.0'
-  - '@oxlint/binding-linux-s390x-gnu@1.96.0'
-  - '@oxlint/binding-linux-x64-gnu@1.96.0'
-  - '@oxlint/binding-linux-x64-musl@1.96.0'
-  - '@oxlint/binding-openharmony-arm64@1.96.0'
-  - '@oxlint/binding-win32-arm64-msvc@1.96.0'
-  - '@oxlint/binding-win32-ia32-msvc@1.96.0'
-  - '@oxlint/binding-win32-x64-msvc@1.96.0'
-  - '@stylistic/eslint-plugin@6.0.1'
-  - '@typescript-eslint/eslint-plugin@8.74.0'
-  - '@typescript-eslint/parser@8.74.0'
-  - '@typescript-eslint/project-service@8.74.0'
-  - '@typescript-eslint/scope-manager@8.74.0'
-  - '@typescript-eslint/tsconfig-utils@8.74.0'
-  - '@typescript-eslint/type-utils@8.74.0'
-  - '@typescript-eslint/types@8.74.0'
-  - '@typescript-eslint/typescript-estree@8.74.0'
-  - '@typescript-eslint/utils@8.74.0'
-  - '@typescript-eslint/visitor-keys@8.74.0'
-  - oxlint@1.96.0
-  - typescript-eslint@8.74.0
+  # Update the binding pattern with Oxlint. pnpm only prunes exact package names.
+  - '@oxlint/binding-*@1.97.0'
+  - '@stylistic/eslint-plugin@6.1.0'
+  - '@typescript-eslint/eslint-plugin@8.75.0'
+  - '@typescript-eslint/parser@8.75.0'
+  - '@typescript-eslint/project-service@8.75.0'
+  - '@typescript-eslint/scope-manager@8.75.0'
+  - '@typescript-eslint/tsconfig-utils@8.75.0'
+  - '@typescript-eslint/type-utils@8.75.0'
+  - '@typescript-eslint/types@8.75.0'
+  - '@typescript-eslint/typescript-estree@8.75.0'
+  - '@typescript-eslint/utils@8.75.0'
+  - '@typescript-eslint/visitor-keys@8.75.0'
+  - oxlint@1.97.0
+  - tinyexec@1.5.1
+  - typescript-eslint@8.75.0
