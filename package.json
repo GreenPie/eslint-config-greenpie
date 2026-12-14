@@ -7,7 +7,7 @@
   "author": "Roman Nuritdinov (Ky6uk)",
   "license": "MIT",
   "type": "module",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "homepage": "https://github.com/GreenPie/eslint-config-greenpie",
   "repository": {
     "type": "git",
@@ -39,27 +39,27 @@
     "oxlint"
   ],
   "devDependencies": {
-    "@changesets/cli": "^3.1.0",
+    "@changesets/cli": "^3.2.0",
     "@stylistic/eslint-plugin": "^6.1.0",
-    "@types/node": "^26.6.11",
-    "eslint": "^10.16.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
     "husky": "^9.1.7",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "taze": "^21.3.0",
     "tinyexec": "^1.5.1",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "valibot": "1.6.0",
     "vitest": "^5.1.2",
     "vue": "^3.5.47"
   },
   "peerDependencies": {
     "@stylistic/eslint-plugin": "^6.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "peerDependenciesMeta": {
     "@stylistic/eslint-plugin": {
