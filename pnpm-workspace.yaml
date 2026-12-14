@@ -3,18 +3,18 @@ minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - eslint-plugin-vue@10.13.0
   # Update the binding pattern with Oxlint. pnpm only prunes exact package names.
-  - '@oxlint/binding-*@1.97.0'
+  - '@oxlint/binding-*@1.98.0'
   - '@stylistic/eslint-plugin@6.1.0'
-  - '@typescript-eslint/eslint-plugin@8.75.0'
-  - '@typescript-eslint/parser@8.75.0'
-  - '@typescript-eslint/project-service@8.75.0'
-  - '@typescript-eslint/scope-manager@8.75.0'
-  - '@typescript-eslint/tsconfig-utils@8.75.0'
-  - '@typescript-eslint/type-utils@8.75.0'
-  - '@typescript-eslint/types@8.75.0'
-  - '@typescript-eslint/typescript-estree@8.75.0'
-  - '@typescript-eslint/utils@8.75.0'
-  - '@typescript-eslint/visitor-keys@8.75.0'
-  - oxlint@1.97.0
+  - '@typescript-eslint/eslint-plugin@8.76.0'
+  - '@typescript-eslint/parser@8.76.0'
+  - '@typescript-eslint/project-service@8.76.0'
+  - '@typescript-eslint/scope-manager@8.76.0'
+  - '@typescript-eslint/tsconfig-utils@8.76.0'
+  - '@typescript-eslint/type-utils@8.76.0'
+  - '@typescript-eslint/types@8.76.0'
+  - '@typescript-eslint/typescript-estree@8.76.0'
+  - '@typescript-eslint/utils@8.76.0'
+  - '@typescript-eslint/visitor-keys@8.76.0'
+  - oxlint@1.98.0
   - tinyexec@1.5.1
-  - typescript-eslint@8.75.0
+  - typescript-eslint@8.76.0
