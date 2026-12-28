@@ -208,6 +208,9 @@ export default defineConfig({
     // TypeScript specific Rules
 
     '@typescript-eslint/no-extraneous-class': 'error',
+    '@typescript-eslint/no-unsafe-operand': 'error',
+    // Removing an unused property from a parameter type can break callers that pass it.
+    '@typescript-eslint/no-unused-destructure-type-properties': 'off',
     '@typescript-eslint/typedef': 'error',
 
     /*

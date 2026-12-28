@@ -257,6 +257,7 @@ export default defineConfig(
       'vue/no-boolean-default': 'error',
       'vue/no-define-model-default': 'error',
       'vue/no-deprecated-html-elements': 'error',
+      'vue/no-dollar-el': 'error',
       'vue/no-duplicate-attr-inheritance': 'error',
       'vue/no-duplicate-class-names': 'error',
       'vue/no-empty-component-block': 'error',
